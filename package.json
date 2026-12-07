@@ -1,0 +1,9 @@
+{
+  "name": "ai-work",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Web service for Context Desk marketing project",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
